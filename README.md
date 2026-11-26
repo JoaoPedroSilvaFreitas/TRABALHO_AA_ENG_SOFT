@@ -117,17 +117,15 @@ Agrupar as classes soltas em quatro blocos reduz o acoplamento e facilita enxerg
     Formato, Tamanho, Massa, Recheio, Cobertura, Acrescimo
     Embalagem (Caixa, Forminha)
 
-2. Estoque e Ficha Técnica
+2. Produção e Cozinha
+    Cozinha
+    Forno, Geladeira
+    Confeiteira
     Estoque
     Insumo (Ingrediente, Embalagem)
     Receita / FichaTecnica (mapeia quais insumos e quantidades cada produto consome)
 
-3. Produção e Cozinha
-    Cozinha
-    Forno, Geladeira
-    Confeiteira
-
-4. Comercial e Entrega
+3. Comercial e Entrega
     Pedido
     Cliente, Endereco, Entregador
     Pagamento (Pix, Dinheiro, Cartão)
@@ -156,13 +154,13 @@ Agrupar as classes soltas em quatro blocos reduz o acoplamento e facilita enxerg
 
 [ ] Estrutural - Adapter - Adaptar os dados do Pedido para uma interface simulada de emissão de NotaFiscal externa ou gateway de Pagamento. Encaixe natural e isola o domínio fiscal que você não domina.
 
-[X] Estrutural - Proxy - EstoqueProxy ou PedidoProxy (Protection Proxy) restringindo operações sensíveis (ex: dar desconto, cancelar Pedido em produção, ajustar estoque) apenas à Confeiteira administradora. Encaixe claro e fácil de testar.
+[ ] Estrutural - Proxy - EstoqueProxy ou PedidoProxy (Protection Proxy) restringindo operações sensíveis (ex: dar desconto, cancelar Pedido em produção, ajustar estoque) apenas à Confeiteira administradora. Encaixe claro e fácil de testar.
 
-[ ] Comportamental - State - Ciclo de vida do Pedido (Orcamento $\rightarrow$ Confirmada $\rightarrow$ EmProducao $\rightarrow$ Pronta $\rightarrow$ Entregue / Cancelada). Encaixe natural.
+[X] Comportamental - State - Ciclo de vida do Pedido (Orcamento $\rightarrow$ Confirmada $\rightarrow$ EmProducao $\rightarrow$ Pronta $\rightarrow$ Entregue / Cancelada). Encaixe natural.
 
 [ ] Comportamental - Memento - Salvar snapshots do Pedido durante o orçamento para restaurar configurações anteriores se o cliente desistir de uma alteração. Encaixe coerente com State.
 
-[ ] Comportamental - Strategy - Regras de Pagamento (desconto no Pix, taxa/parcelas no Cartão, troco no Dinheiro) ou cálculo de taxa de entrega por Endereco. Encaixe natural.
+[X] Comportamental - Strategy - Regras de Pagamento (desconto no Pix, taxa/parcelas no Cartão, troco no Dinheiro) ou cálculo de taxa de entrega por Endereco. Encaixe natural.
 
 [ ] Comportamental - Template Method - Esqueleto fixo do preparo (ProcessoProducao: separar insumos $\rightarrow$ preparar massa $\rightarrow$ assar $\rightarrow$ montar $\rightarrow$ embalar), variando passos entre Bolo, Torta e Doce. Encaixe natural.
 
