@@ -178,5 +178,3 @@ Agrupar as classes soltas em quatro blocos reduz o acoplamento e facilita enxerg
 
 [ ] Comportamental - Interpreter - Descartado, fica muito forçado
 
-
-

@@ -1,5 +1,9 @@
 package confeitaria.produtos;
 
-public class ItemEncomenda {
-    
+import java.math.BigDecimal;
+
+public interface ItemEncomenda {
+    BigDecimal calcularPreco();
+    String getDescricao();
+    void aceitar(ItemVisitor visitor);
 }
