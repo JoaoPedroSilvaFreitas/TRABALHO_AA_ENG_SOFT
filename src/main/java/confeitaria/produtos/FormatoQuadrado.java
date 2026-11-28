@@ -1,5 +1,5 @@
 package confeitaria.produtos;
 
-public class AcressimoNutella {
+public class FormatoQuadrado {
     
 }

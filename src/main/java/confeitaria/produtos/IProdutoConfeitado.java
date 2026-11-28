@@ -1,5 +1,5 @@
 package confeitaria.produtos;
 
-public class AcressimoGeleia {
+public class IProdutoConfeitado {
     
 }
