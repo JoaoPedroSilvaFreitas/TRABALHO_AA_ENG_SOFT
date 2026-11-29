@@ -1,5 +1,7 @@
 package confeitaria.producao;
 
-public class IComandoCozinha {
-    
+public interface IComandoCozinha {
+    void executar();
+    void desfazer();
+    String getDescricao();
 }

@@ -1,5 +1,14 @@
 package confeitaria.comercial;
 
-public class PedidoEntregue {
-    
+public class PedidoEntregue implements IPedidoEstado {
+
+    @Override
+    public String getNome() {
+        return "ENTREGUE";
+    }
+
+    @Override
+    public boolean permiteFaturamento() {
+        return true;
+    }
 }

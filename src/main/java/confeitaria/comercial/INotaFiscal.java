@@ -1,5 +1,4 @@
 package confeitaria.comercial;
-
-public class INotaFiscal {
-    
+public interface INotaFiscal {
+    String emitir(Pedido pedido);
 }
