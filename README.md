@@ -1,27 +1,6 @@
 Sistema para uma confeitaria pequena que realiza encomendas de bolos e doces. O objetivo é tentar usar o máximo de padrões de projeto possivel (desde que haja necessidade) para desenvolver um sistema interno que auxilia com registro de encomendas/produção/administração da confeitaria, os padrões de projeto são:
 
-chainodresponsability
-command
-interpreter
-iterator
-mediator
-memento
-observer
-state
-strategy
-templatemethod
-visitor
-abstractfactory
-builder
-factorymethod
-prototype
-singleton
-adapter
-bridge
-composite
-decorator
-flyweight
-proxy
+![DiagramaDeClasses](DiagramaDeClasses.jpg)
 
 
 ## Regras de negocio:
