@@ -1,25 +1,28 @@
 package confeitaria.produtos;
+import confeitaria.producao.Insumo;
 
 import java.math.BigDecimal;
 import java.util.Objects;
 
-public abstract class Embalagem {
-    private final String codigoInsumo;
-    private final String descricao;
+public abstract class Embalagem extends Insumo {
+    private static final double QUANTIDADE_MINIMA_PADRAO = 5.0;
     private final BigDecimal custoUnitario;
 
     protected Embalagem(String codigoInsumo, String descricao, BigDecimal custoUnitario) {
-        this.codigoInsumo = Objects.requireNonNull(codigoInsumo);
-        this.descricao = Objects.requireNonNull(descricao);
-        this.custoUnitario = Objects.requireNonNull(custoUnitario);
+        this(codigoInsumo, descricao, custoUnitario, QUANTIDADE_MINIMA_PADRAO);
+    }
+
+    protected Embalagem(String codigoInsumo, String descricao, BigDecimal custoUnitario, double quantidadeMinima) {
+        super(codigoInsumo, descricao, "un", quantidadeMinima);
+        this.custoUnitario = Objects.requireNonNull(custoUnitario, "Custo unitário é obrigatório.");
     }
 
     public String getCodigoInsumo() {
-        return codigoInsumo;
+        return getCodigo();
     }
 
     public String getDescricao() {
-        return descricao;
+        return getNome();
     }
 
     public BigDecimal getCustoUnitario() {
