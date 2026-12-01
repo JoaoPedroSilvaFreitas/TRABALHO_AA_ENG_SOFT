@@ -1,3 +1,10 @@
+Grupo:
+João Pedro Silva Freitas 201935033
+Leonardo Vieira Silva 202235038
+Luíza Machado Costa Nascimento 202235021
+
+
+
 Sistema para uma confeitaria pequena que realiza encomendas de bolos e doces. O objetivo é tentar usar o máximo de padrões de projeto possivel (desde que haja necessidade) para desenvolver um sistema interno que auxilia com registro de encomendas/produção/administração da confeitaria, os padrões de projeto são:
 
 ![DiagramaDeClasses](DiagramaDeClasses.png)
