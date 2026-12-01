@@ -1,6 +1,6 @@
 Sistema para uma confeitaria pequena que realiza encomendas de bolos e doces. O objetivo é tentar usar o máximo de padrões de projeto possivel (desde que haja necessidade) para desenvolver um sistema interno que auxilia com registro de encomendas/produção/administração da confeitaria, os padrões de projeto são:
 
-![DiagramaDeClasses](DiagramaDeClasses.jpg)
+![DiagramaDeClasses](DiagramaDeClasses.png)
 
 
 ## Regras de negocio:

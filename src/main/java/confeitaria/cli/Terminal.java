@@ -1,5 +1,7 @@
 package confeitaria.cli;
 
+import java.io.InputStream;
+import java.io.PrintStream;
 import java.math.BigDecimal;
 import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
@@ -11,34 +13,42 @@ import java.util.function.Function;
 
 /**
  * Adaptador de entrada/saída do console. Centraliza a leitura validada e a
- * formatação em pt-BR para que os comandos não dependam diretamente de
- * {@link Scanner} nem de {@code System.out}.
+ * formatação em pt-BR. Os fluxos podem ser injetados para testes.
  */
 public class Terminal {
 
     private static final DateTimeFormatter FORMATO_DATA = DateTimeFormatter.ISO_LOCAL_DATE;
     private static final Locale LOCALE_BR = Locale.forLanguageTag("pt-BR");
 
-    private final Scanner scanner = new Scanner(System.in);
+    private final Scanner scanner;
+    private final PrintStream saida;
+
+    public Terminal() {
+        this(System.in, System.out);
+    }
+
+    public Terminal(InputStream entrada, PrintStream saida) {
+        this.scanner = new Scanner(entrada);
+        this.saida = saida;
+    }
 
     public void imprimir(String texto) {
-        System.out.println(texto);
+        saida.println(texto);
     }
 
     public void imprimir() {
-        System.out.println();
+        saida.println();
     }
 
     public void printf(String formato, Object... argumentos) {
-        System.out.printf(LOCALE_BR, formato, argumentos);
+        saida.printf(LOCALE_BR, formato, argumentos);
     }
 
     public String lerLinha(String prompt) {
-        System.out.print(prompt);
+        saida.print(prompt);
         if (!scanner.hasNextLine()) {
-            System.out.println();
-            System.out.println("Entrada encerrada. Até logo!");
-            System.exit(0);
+            saida.println();
+            throw new EntradaEncerradaException("Entrada encerrada.");
         }
         return scanner.nextLine().trim();
     }
@@ -120,5 +130,12 @@ public class Terminal {
 
     public String moeda(BigDecimal valor) {
         return String.format(LOCALE_BR, "R$ %,.2f", valor.doubleValue());
+    }
+
+    /** Encerramento do fluxo de entrada, tratado pelo loop principal. */
+    public static class EntradaEncerradaException extends RuntimeException {
+        public EntradaEncerradaException(String mensagem) {
+            super(mensagem);
+        }
     }
 }

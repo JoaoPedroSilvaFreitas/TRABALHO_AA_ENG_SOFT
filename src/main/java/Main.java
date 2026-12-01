@@ -54,16 +54,20 @@ public class Main {
         terminal.imprimir(SEPARADOR);
         terminal.imprimir("Pedidos, produção, estoque, pagamento e nota fiscal em um só lugar.");
 
-        while (true) {
-            terminal.imprimir();
-            terminal.imprimir(SEPARADOR);
-            menu.imprimir();
-            terminal.imprimir(SEPARADOR);
-            int opcao = terminal.lerInteiro("Opção: ", 0, menu.idMaximo());
-            if (opcao == 0) {
-                break;
+        try {
+            while (true) {
+                terminal.imprimir();
+                terminal.imprimir(SEPARADOR);
+                menu.imprimir();
+                terminal.imprimir(SEPARADOR);
+                int opcao = terminal.lerInteiro("Opção: ", 0, menu.idMaximo());
+                if (opcao == 0) {
+                    break;
+                }
+                menu.executar(opcao);
             }
-            menu.executar(opcao);
+        } catch (Terminal.EntradaEncerradaException e) {
+            terminal.imprimir(e.getMessage());
         }
         terminal.imprimir("Até logo!");
     }
