@@ -135,7 +135,7 @@ Agrupar as classes soltas em quatro blocos reduz o acoplamento e facilita enxerg
 
 [X] Estrutural - Proxy - EstoqueProxy ou PedidoProxy (Protection Proxy) restringindo operações sensíveis (ex: dar desconto, cancelar Pedido em produção, ajustar estoque) apenas à Confeiteira administradora. Encaixe claro e fácil de testar.
 
-[X] Comportamental - State - Ciclo de vida do Pedido (Orcamento $\rightarrow$ Confirmada $\rightarrow$ EmProducao $\rightarrow$ Pronta $\rightarrow$ Entregue / Cancelada). Encaixe natural.
+[X] Comportamental - State - Ciclo de vida do Pedido (Orcamento $\rightarrow$ Confirmada $\rightarrow$ EmProducao $\rightarrow$ Pronta $\rightarrow$ Entregue / Cancelada). Encaixe natural. Diagrama de transição: [DiagramaTransicaoEstados.png](DiagramaTransicaoEstados.png) (editável em [DiagramaTransicaoEstados.drawio](DiagramaTransicaoEstados.drawio)).
 
 [X] Comportamental - Memento - Salvar snapshots do Pedido durante o orçamento para restaurar configurações anteriores se o cliente desistir de uma alteração. Encaixe coerente com State.
 
@@ -156,4 +156,8 @@ Agrupar as classes soltas em quatro blocos reduz o acoplamento e facilita enxerg
 [X] Comportamental - Visitor - Operações transversais sobre os diferentes tipos de ItemEncomenda sem poluir as classes de produto (ex: CalculoInsumosVisitor, RelatorioProducaoVisitor).Útil para separar relatórios e cálculos de consumo das entidades.
 
 [ ] Comportamental - Interpreter - Descartado, fica muito forçado
+
+## Diagrama de transição de estados do Pedido
+
+![Diagrama de transição de estados](DiagramaTransicaoEstados.png)
 
