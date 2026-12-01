@@ -21,4 +21,9 @@ public class PedidoPronto implements IPedidoEstado {
                 : " via retirada no local";
         pedido.notificarEvento("Pedido #" + pedido.getId() + " entregue" + responsavel + ".");
     }
+
+    @Override
+    public void avancar(Pedido pedido) {
+        pedido.entregar();
+    }
 }

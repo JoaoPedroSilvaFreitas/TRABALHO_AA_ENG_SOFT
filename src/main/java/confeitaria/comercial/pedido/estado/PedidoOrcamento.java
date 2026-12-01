@@ -24,6 +24,17 @@ public class PedidoOrcamento implements IPedidoEstado {
     }
 
     @Override
+    public boolean permiteConfirmar() {
+        return true;
+    }
+
+    @Override
+    public void avancar(Pedido pedido) {
+        throw new IllegalStateException(
+                "O pedido ainda é um orçamento. Confirme-o antes de avançar a produção.");
+    }
+
+    @Override
     public void confirmar(Pedido pedido, ValidadorViabilidade validador, Cozinha cozinha) {
         Objects.requireNonNull(validador, "Cadeia de validação é obrigatória.");
         Objects.requireNonNull(cozinha, "Cozinha é obrigatória.");

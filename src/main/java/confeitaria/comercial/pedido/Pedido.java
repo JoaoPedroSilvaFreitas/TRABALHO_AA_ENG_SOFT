@@ -92,6 +92,14 @@ public class Pedido extends Observable {
         return pagamento.calcularValorFinal(calcularValorBase());
     }
 
+    public boolean permiteConfirmar() {
+        return estadoAtual.permiteConfirmar();
+    }
+
+    public void avancar() {
+        estadoAtual.avancar(this);
+    }
+
     // Edicao permitida somente em Orcamento
     public void alterarItem(ItemEncomenda novoItem) {
         validarPermissaoEdicao();

@@ -24,6 +24,11 @@ public class PedidoConfirmado implements IPedidoEstado {
     }
 
     @Override
+    public void avancar(Pedido pedido) {
+        pedido.iniciarProducao();
+    }
+
+    @Override
     public void cancelar(Pedido pedido, Cozinha cozinha) {
         Objects.requireNonNull(cozinha, "Cozinha é obrigatória para estornar reservas.");
         if (pedido.getSolicitacaoProducao() != null) {
