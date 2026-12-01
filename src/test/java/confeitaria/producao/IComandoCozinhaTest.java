@@ -1,5 +1,17 @@
 package confeitaria.producao;
 
+import confeitaria.producao.agenda.AgendarFornoCommand;
+import confeitaria.producao.agenda.AlocarGeladeiraCommand;
+import confeitaria.producao.agenda.IComandoCozinha;
+import confeitaria.producao.agenda.ReservarInsumosCommand;
+import confeitaria.producao.cozinha.Confeiteira;
+import confeitaria.producao.cozinha.Forno;
+import confeitaria.producao.cozinha.Geladeira;
+import confeitaria.producao.estoque.Estoque;
+import confeitaria.producao.estoque.EstoqueProxy;
+import confeitaria.producao.estoque.IEstoque;
+import confeitaria.producao.estoque.Ingrediente;
+
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 

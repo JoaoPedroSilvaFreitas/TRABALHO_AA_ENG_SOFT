@@ -1,13 +1,21 @@
 package confeitaria.comercial;
 
+import confeitaria.comercial.pagamento.PagamentoCartao;
+import confeitaria.comercial.pagamento.PagamentoDinheiro;
+import confeitaria.comercial.pagamento.PagamentoPix;
+import confeitaria.comercial.pedido.HistoricoPedido;
+import confeitaria.comercial.pedido.Pedido;
+import confeitaria.comercial.pedido.PedidoMemento;
+import confeitaria.comercial.usuarios.Cliente;
+
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
-import confeitaria.produtos.CatalogoSaboresFactory;
-import confeitaria.produtos.CentoBombom;
-import confeitaria.produtos.CentoDoce;
-import confeitaria.produtos.Encomenda;
-import confeitaria.produtos.ItemEncomenda;
-import confeitaria.produtos.SaborFlyweight;
+import confeitaria.produtos.catalogo.CatalogoSaboresFactory;
+import confeitaria.produtos.catalogo.CentoBombom;
+import confeitaria.produtos.catalogo.CentoDoce;
+import confeitaria.produtos.catalogo.Encomenda;
+import confeitaria.produtos.catalogo.ItemEncomenda;
+import confeitaria.produtos.catalogo.SaborFlyweight;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;

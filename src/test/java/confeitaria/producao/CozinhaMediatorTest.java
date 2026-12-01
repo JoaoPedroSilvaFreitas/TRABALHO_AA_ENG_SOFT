@@ -1,17 +1,27 @@
 package confeitaria.producao;
 
+import confeitaria.producao.agenda.IComandoCozinha;
+import confeitaria.producao.cozinha.Confeiteira;
+import confeitaria.producao.cozinha.Cozinha;
+import confeitaria.producao.cozinha.Forno;
+import confeitaria.producao.cozinha.Geladeira;
+import confeitaria.producao.estoque.Estoque;
+import confeitaria.producao.estoque.EstoqueProxy;
+import confeitaria.producao.estoque.IEstoque;
+import confeitaria.producao.processo.SolicitacaoProducao;
+
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
-import confeitaria.produtos.BoloBuilder;
-import confeitaria.produtos.CatalogoSaboresFactory;
-import confeitaria.produtos.CentoDoce;
-import confeitaria.produtos.Cobertura;
-import confeitaria.produtos.FormatoRedondo;
-import confeitaria.produtos.ItemEncomenda;
-import confeitaria.produtos.Massa;
-import confeitaria.produtos.Recheio;
-import confeitaria.produtos.SaborFlyweight;
-import confeitaria.produtos.Tamanho;
+import confeitaria.produtos.montagem.BoloBuilder;
+import confeitaria.produtos.catalogo.CatalogoSaboresFactory;
+import confeitaria.produtos.catalogo.CentoDoce;
+import confeitaria.produtos.catalogo.Cobertura;
+import confeitaria.produtos.formato.FormatoRedondo;
+import confeitaria.produtos.catalogo.ItemEncomenda;
+import confeitaria.produtos.catalogo.Massa;
+import confeitaria.produtos.catalogo.Recheio;
+import confeitaria.produtos.catalogo.SaborFlyweight;
+import confeitaria.produtos.formato.Tamanho;
 
 import java.time.LocalDate;
 import java.util.Arrays;

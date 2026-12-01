@@ -1,5 +1,8 @@
 package confeitaria.produtos;
 
+import confeitaria.produtos.catalogo.CatalogoSaboresFactory;
+import confeitaria.produtos.catalogo.SaborFlyweight;
+
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 

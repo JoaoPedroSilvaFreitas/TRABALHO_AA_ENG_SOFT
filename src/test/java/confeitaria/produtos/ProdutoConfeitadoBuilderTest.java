@@ -1,5 +1,16 @@
 package confeitaria.produtos;
 
+import confeitaria.produtos.catalogo.Bolo;
+import confeitaria.produtos.catalogo.Cobertura;
+import confeitaria.produtos.catalogo.Massa;
+import confeitaria.produtos.catalogo.Recheio;
+import confeitaria.produtos.catalogo.Torta;
+import confeitaria.produtos.formato.FormatoQuadrado;
+import confeitaria.produtos.formato.FormatoRedondo;
+import confeitaria.produtos.formato.Tamanho;
+import confeitaria.produtos.montagem.BoloBuilder;
+import confeitaria.produtos.montagem.TortaBuilder;
+
 import org.junit.jupiter.api.Test;
 
 import java.math.BigDecimal;

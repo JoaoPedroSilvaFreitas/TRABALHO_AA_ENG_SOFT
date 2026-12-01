@@ -1,5 +1,10 @@
 package confeitaria.comercial;
 
+import confeitaria.comercial.pagamento.IPagamentoStrategy;
+import confeitaria.comercial.pagamento.PagamentoCartao;
+import confeitaria.comercial.pagamento.PagamentoDinheiro;
+import confeitaria.comercial.pagamento.PagamentoPix;
+
 import org.junit.jupiter.api.Test;
 
 import java.math.BigDecimal;

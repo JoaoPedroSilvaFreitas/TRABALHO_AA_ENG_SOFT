@@ -1,5 +1,25 @@
 package confeitaria.produtos;
 
+import confeitaria.produtos.catalogo.Bolo;
+import confeitaria.produtos.catalogo.CatalogoSaboresFactory;
+import confeitaria.produtos.catalogo.CentoBombom;
+import confeitaria.produtos.catalogo.CentoDoce;
+import confeitaria.produtos.catalogo.Cobertura;
+import confeitaria.produtos.catalogo.Encomenda;
+import confeitaria.produtos.catalogo.ItemEncomenda;
+import confeitaria.produtos.catalogo.ItemVisitor;
+import confeitaria.produtos.catalogo.Massa;
+import confeitaria.produtos.catalogo.Recheio;
+import confeitaria.produtos.catalogo.SaborFlyweight;
+import confeitaria.produtos.catalogo.Torta;
+import confeitaria.produtos.formato.FormatoRedondo;
+import confeitaria.produtos.formato.Tamanho;
+import confeitaria.produtos.montagem.BoloBuilder;
+import confeitaria.produtos.montagem.TortaBuilder;
+import confeitaria.produtos.personalizacao.AcrescimoDecorator;
+import confeitaria.produtos.personalizacao.DecoracaoExtraDecorator;
+import confeitaria.produtos.personalizacao.TipoAcrescimo;
+
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 

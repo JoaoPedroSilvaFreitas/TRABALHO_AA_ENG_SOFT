@@ -1,20 +1,25 @@
 package confeitaria.producao;
 
+import confeitaria.producao.processo.ProcessoProducao;
+import confeitaria.producao.processo.ProducaoBolo;
+import confeitaria.producao.processo.ProducaoDoce;
+import confeitaria.producao.processo.ProducaoTorta;
+
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
-import confeitaria.produtos.Bolo;
-import confeitaria.produtos.BoloBuilder;
-import confeitaria.produtos.CatalogoSaboresFactory;
-import confeitaria.produtos.CentoDoce;
-import confeitaria.produtos.Cobertura;
-import confeitaria.produtos.FormatoQuadrado;
-import confeitaria.produtos.FormatoRedondo;
-import confeitaria.produtos.Massa;
-import confeitaria.produtos.Recheio;
-import confeitaria.produtos.SaborFlyweight;
-import confeitaria.produtos.Tamanho;
-import confeitaria.produtos.Torta;
-import confeitaria.produtos.TortaBuilder;
+import confeitaria.produtos.catalogo.Bolo;
+import confeitaria.produtos.montagem.BoloBuilder;
+import confeitaria.produtos.catalogo.CatalogoSaboresFactory;
+import confeitaria.produtos.catalogo.CentoDoce;
+import confeitaria.produtos.catalogo.Cobertura;
+import confeitaria.produtos.formato.FormatoQuadrado;
+import confeitaria.produtos.formato.FormatoRedondo;
+import confeitaria.produtos.catalogo.Massa;
+import confeitaria.produtos.catalogo.Recheio;
+import confeitaria.produtos.catalogo.SaborFlyweight;
+import confeitaria.produtos.formato.Tamanho;
+import confeitaria.produtos.catalogo.Torta;
+import confeitaria.produtos.montagem.TortaBuilder;
 
 import java.util.Arrays;
 import java.util.List;

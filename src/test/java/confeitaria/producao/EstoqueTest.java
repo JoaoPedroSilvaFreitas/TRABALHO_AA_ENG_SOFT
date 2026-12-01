@@ -1,10 +1,15 @@
 package confeitaria.producao;
 
+import confeitaria.producao.cozinha.Confeiteira;
+import confeitaria.producao.estoque.Estoque;
+import confeitaria.producao.estoque.Ingrediente;
+import confeitaria.producao.estoque.Insumo;
+
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
-import confeitaria.produtos.CaixaRedonda;
-import confeitaria.produtos.Tamanho;
+import confeitaria.produtos.embalagem.CaixaRedonda;
+import confeitaria.produtos.formato.Tamanho;
 
 import java.util.Map;
 

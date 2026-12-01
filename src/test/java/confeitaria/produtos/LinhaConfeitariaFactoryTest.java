@@ -1,5 +1,23 @@
 package confeitaria.produtos;
 
+import confeitaria.produtos.catalogo.Bolo;
+import confeitaria.produtos.catalogo.CatalogoSaboresFactory;
+import confeitaria.produtos.catalogo.CentoDoce;
+import confeitaria.produtos.catalogo.Cobertura;
+import confeitaria.produtos.catalogo.ItemEncomenda;
+import confeitaria.produtos.catalogo.Massa;
+import confeitaria.produtos.catalogo.Recheio;
+import confeitaria.produtos.catalogo.Torta;
+import confeitaria.produtos.embalagem.CaixaDoce;
+import confeitaria.produtos.embalagem.CaixaQuadrada;
+import confeitaria.produtos.embalagem.CaixaRedonda;
+import confeitaria.produtos.embalagem.Embalagem;
+import confeitaria.produtos.formato.Tamanho;
+import confeitaria.produtos.montagem.LinhaBoloQuadradoFactory;
+import confeitaria.produtos.montagem.LinhaConfeitariaFactory;
+import confeitaria.produtos.montagem.LinhaDocesFactory;
+import confeitaria.produtos.montagem.LinhaTortaFactory;
+
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;

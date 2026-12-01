@@ -1,24 +1,29 @@
 package confeitaria.producao;
 
+import confeitaria.producao.processo.SolicitacaoProducao;
+import confeitaria.producao.relatorio.CalculoInsumosVisitor;
+import confeitaria.producao.relatorio.RelatorioProducaoVisitor;
+import confeitaria.produtos.catalogo.Bolo;
+
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
-import confeitaria.produtos.AcrescimoDecorator;
-import confeitaria.produtos.BoloBuilder;
-import confeitaria.produtos.CatalogoSaboresFactory;
-import confeitaria.produtos.CentoBombom;
-import confeitaria.produtos.CentoDoce;
-import confeitaria.produtos.Cobertura;
-import confeitaria.produtos.DecoracaoExtraDecorator;
-import confeitaria.produtos.Encomenda;
-import confeitaria.produtos.FormatoQuadrado;
-import confeitaria.produtos.FormatoRedondo;
-import confeitaria.produtos.ItemEncomenda;
-import confeitaria.produtos.Massa;
-import confeitaria.produtos.Recheio;
-import confeitaria.produtos.SaborFlyweight;
-import confeitaria.produtos.Tamanho;
-import confeitaria.produtos.TipoAcrescimo;
-import confeitaria.produtos.TortaBuilder;
+import confeitaria.produtos.personalizacao.AcrescimoDecorator;
+import confeitaria.produtos.montagem.BoloBuilder;
+import confeitaria.produtos.catalogo.CatalogoSaboresFactory;
+import confeitaria.produtos.catalogo.CentoBombom;
+import confeitaria.produtos.catalogo.CentoDoce;
+import confeitaria.produtos.catalogo.Cobertura;
+import confeitaria.produtos.personalizacao.DecoracaoExtraDecorator;
+import confeitaria.produtos.catalogo.Encomenda;
+import confeitaria.produtos.formato.FormatoQuadrado;
+import confeitaria.produtos.formato.FormatoRedondo;
+import confeitaria.produtos.catalogo.ItemEncomenda;
+import confeitaria.produtos.catalogo.Massa;
+import confeitaria.produtos.catalogo.Recheio;
+import confeitaria.produtos.catalogo.SaborFlyweight;
+import confeitaria.produtos.formato.Tamanho;
+import confeitaria.produtos.personalizacao.TipoAcrescimo;
+import confeitaria.produtos.montagem.TortaBuilder;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;

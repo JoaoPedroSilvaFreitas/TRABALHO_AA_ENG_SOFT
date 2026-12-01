@@ -1,5 +1,12 @@
 package confeitaria.producao;
 
+import confeitaria.producao.cozinha.Confeiteira;
+import confeitaria.producao.estoque.Estoque;
+import confeitaria.producao.estoque.EstoqueProxy;
+import confeitaria.producao.estoque.IEstoque;
+import confeitaria.producao.estoque.Ingrediente;
+import confeitaria.producao.estoque.Insumo;
+
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 

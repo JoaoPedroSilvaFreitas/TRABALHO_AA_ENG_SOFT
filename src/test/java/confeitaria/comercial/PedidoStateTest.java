@@ -1,28 +1,34 @@
 package confeitaria.comercial;
 
+import confeitaria.comercial.pagamento.IPagamentoStrategy;
+import confeitaria.comercial.pagamento.PagamentoCartao;
+import confeitaria.comercial.pagamento.PagamentoPix;
+import confeitaria.comercial.pedido.Pedido;
+import confeitaria.comercial.usuarios.Cliente;
+
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
-import confeitaria.producao.Confeiteira;
-import confeitaria.producao.Cozinha;
-import confeitaria.producao.Estoque;
-import confeitaria.producao.EstoqueProxy;
-import confeitaria.producao.Forno;
-import confeitaria.producao.Geladeira;
-import confeitaria.producao.IEstoque;
-import confeitaria.producao.Ingrediente;
-import confeitaria.producao.ValidadorAgenda;
-import confeitaria.producao.ValidadorEstoque;
-import confeitaria.producao.ValidadorForno;
-import confeitaria.producao.ValidadorGeladeira;
-import confeitaria.producao.ValidadorViabilidade;
-import confeitaria.produtos.BoloBuilder;
-import confeitaria.produtos.CaixaRedonda;
-import confeitaria.produtos.Cobertura;
-import confeitaria.produtos.FormatoRedondo;
-import confeitaria.produtos.ItemEncomenda;
-import confeitaria.produtos.Massa;
-import confeitaria.produtos.Recheio;
-import confeitaria.produtos.Tamanho;
+import confeitaria.producao.cozinha.Confeiteira;
+import confeitaria.producao.cozinha.Cozinha;
+import confeitaria.producao.estoque.Estoque;
+import confeitaria.producao.estoque.EstoqueProxy;
+import confeitaria.producao.cozinha.Forno;
+import confeitaria.producao.cozinha.Geladeira;
+import confeitaria.producao.estoque.IEstoque;
+import confeitaria.producao.estoque.Ingrediente;
+import confeitaria.producao.validacao.ValidadorAgenda;
+import confeitaria.producao.validacao.ValidadorEstoque;
+import confeitaria.producao.validacao.ValidadorForno;
+import confeitaria.producao.validacao.ValidadorGeladeira;
+import confeitaria.producao.validacao.ValidadorViabilidade;
+import confeitaria.produtos.montagem.BoloBuilder;
+import confeitaria.produtos.embalagem.CaixaRedonda;
+import confeitaria.produtos.catalogo.Cobertura;
+import confeitaria.produtos.formato.FormatoRedondo;
+import confeitaria.produtos.catalogo.ItemEncomenda;
+import confeitaria.produtos.catalogo.Massa;
+import confeitaria.produtos.catalogo.Recheio;
+import confeitaria.produtos.formato.Tamanho;
 
 import java.time.LocalDate;
 
